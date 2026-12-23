@@ -85,7 +85,7 @@ def fetch_fda_html_only(license_id):
     只抓取電子仿單 (HTML) + 垃圾過濾
     """
     if not license_id:
-    return "查無電子仿單資料 (Excel 未填許可證字號)"
+        return "查無電子仿單資料 (Excel 未填許可證字號)"
     safe_license = urllib.parse.quote(license_id)
     url = f"{BASE_URL}/im_detail_1/{safe_license}"
     
